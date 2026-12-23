@@ -48,7 +48,7 @@ Other dropped columns: `PRT_ID` (identifier), `DATE_SALE`, `DATE_BUILD` (replace
 - On average, predictions differ from the actual price by about ₹9.6 lakh.
 - RMSE is slightly higher than MAE, which means a few predictions have larger errors.
 
-![Actual vs Predicted](actual_vs_predicted.png)
+
 
 ## 🛠️ Tech Stack
 Python, Pandas, NumPy, Scikit-learn, Matplotlib, Jupyter Notebook
