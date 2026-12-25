@@ -56,7 +56,7 @@ Python, Pandas, NumPy, Scikit-learn, Matplotlib, Jupyter Notebook
 ## 📁 Project Files
 - `LR1.ipynb`: notebook with cleaning, model and results
 - `train_chennai_sale.csv`: dataset
-- `actual_vs_predicted.png`: result graph
+-  result graph
 - `README.md`: project documentation
 
 ## ▶️ How to Run
